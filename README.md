@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-OIGS920908MMCSNS04
+OIGS920908MMCSNS04
